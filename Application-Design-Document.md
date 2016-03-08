@@ -1,3 +1,5 @@
+
+***
 #672 - Alvin and Anastasios  
 
 ##1. Problem 
@@ -38,7 +40,7 @@ There are other products providing the information on living conditions in other
 The solution that we are aiming to research and develop further is the first solution as mentioned in section 5. We are aiming to produce an application or website that could compare the user’s current living condition to their intended destination. The main use case is for those who are staying overseas for a much relatively longer period (i.e.: for at least 1 year) in cases such as studying overseas, settling in, designated by workplace, etc.
 
 ###7.1. Input / Output Flowchart  
-![UML Diagram of the input/output process of the proposed application.](https://drive.google.com/open?id=0BzMxsAFgKjElQjQzeUE5QnV3cW8)  
+![UML Diagram of the input/output process of the proposed application.](https://dl.dropboxusercontent.com/u/17657334/672-Group%20Assignment-%20Alvin%20and%20Anastasios.jpg)  
 
 ###7.2. Server side  
 For the purpose intended, the server needs to contain a list of:  
@@ -64,4 +66,3 @@ In the long run, a website will be desirable for PC and Mac users.
 We are going to develop the application using Unity3D engine since it has an ability to quickly prototype an application. It also has the ability to export what we have code to run into different platforms like Android, iOS and Windows. We believe this will be a good platform to work on to make our application as ‘universal’ as possible.  
 
 The programming language that we will use will be mostly JavaScript. The documentation can be accessed via this link. And since what we will be developing will rely heavily on UI, we will be using the UI library.  
-
