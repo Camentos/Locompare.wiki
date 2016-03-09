@@ -54,7 +54,7 @@ For the purpose intended, the server needs to contain a list of:
 - Public activities, e.g.: specific lectures or events, workshops.  
 - Entertainment, e.g.: cinemas, theme park, public park.  
 - Natural environment, e.g.: beaches, forests.  
-- Climate.  
+- Climate  
 - Living costs.e.g. accommodation, transportation.   
 
 ###7.3. Target Devices  
