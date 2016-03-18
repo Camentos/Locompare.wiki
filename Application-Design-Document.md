@@ -27,9 +27,9 @@ Psychologist or therapist such as this.
 ##5. Solutions
 ###5.1. Alternative Solutions  
 Below is a list as a result of brainstorming sessions:  
-1. Application that allows users to input current living situation and target destination. The app then yields comparable result of what is similar and difference between the inputted locations.  
-2. A gamified application that provides random activities or mini games that encourage the users to pick up new activities, visit new places, meet new people or even buy new products.  
-3. A forum or video portal which contains information on living condition in each country. The information can also be filtered based on nationality. So in the case of Bob, he could filter only information or videos which are provided by Cypriots who are living or studying in Estonia.  
+- Application that allows users to input current living situation and target destination. The app then yields comparable result of what is similar and difference between the inputted locations.  
+- A gamified application that provides random activities or mini games that encourage the users to pick up new activities, visit new places, meet new people or even buy new products.  
+- A forum or video portal which contains information on living condition in each country. The information can also be filtered based on nationality. So in the case of Bob, he could filter only information or videos which are provided by Cypriots who are living or studying in Estonia.  
   
 ###5.2. Final Solution  
 We are designing for an application called ‘Locompare’. As the name suggests, the main function is to be a tool to help people to compare locations, based on factors that each user’s prioritize. These factors include, but not limited to food, cultures, entertainment, costs. This application is proposed as a solution which was initially proposed to tackle an extreme fear of changes - called metathesiophobia. We notice that in general, everyone is resistant towards changes because we tend to enjoy having routines and comfort zones. However, this may actually cause uncountable losses of opportunity costs in the long run, such as enjoyment, exploration, friends.
