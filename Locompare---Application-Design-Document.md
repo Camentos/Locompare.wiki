@@ -16,6 +16,8 @@ To avoid misunderstandings, below are some terminologies that will be often used
   
 **Factor :** Another aspect that will be compared in the application. Since there are many things to consider to visit a certain location, such as food, lifestyle, cost, etc., it is decided to refer to such considerations as a factor.  
   
+**The App :** Refers to the application, Locompare.    
+  
 # 2. Use Cases  
 To explain the features, below are several personas and a few specific scenarios.  
   
@@ -37,7 +39,8 @@ Greg is also retired and 65 years old. He is finding a place to retire in order 
 ### 2.1.8. Helen  
 Helen is a 36 years old housewife, who is choosing a school in different town for her son.  
   
-## 2.2. Scenario
+## 2.2. Scenario  
+Below are some detailed scenarios that represent most common usages for Locompare.
 ### 2.2.1. Scenario 1: Bob Is Relocating  
 Bob is a Singaporean. After finishing school at the age of 21, he had been working in Singapore for 5 years. He is single and focusing on career. As a result of good performance, he is offered to be promoted as a branch manager and relocation as a result. Since this is an offer, his superior tells him that he could choose to be relocated between Seoul, Taipei or New York. He then is given time to think of the offer. At home, he uses the app to compare Singapore, Seoul, Taipei and New York - Their climate, lifestyles, traffic condition, safety, food, working environment, living cost. And since he likes to eat, he focuses more on what kinds of food are actually available in each of the four country to decide which country he should choose to relocate. Finally, he feels that he should choose Taipei because according to the information, Taipei has the closest type of food, that makes him feel like home in Singapore. While on the other hand, Taipei is relatively less crowded - something that Bob had been avoiding throughout his life in Singapore.  
 
@@ -47,3 +50,6 @@ Helen and her family are Greek. They lived in Athens. She is a housewife and she
 ### 2.2.3. Scenario 3: Helen and Family (Part II)  
 After some time, Helen’s son received a football scholarship but has to pursue his study in Washington, United States. Since his son already has some friends in Washington, he is way too eager to go. Being closer to her son, Helen decides to move together with him to Washington. But before they go, Helen and her husband uses the app to compare Washington, Koln and her origin in Athens just so that she knows what kind of place she will be living in. This way, she can still be near to her son and be prepared and reduce the effects of any culture shock that she may be having in the future.  
   
+# 3. Design Overview  
+## 3.1. Screen Flow  
+## 3.2. Interface
