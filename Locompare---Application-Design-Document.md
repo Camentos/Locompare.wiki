@@ -60,7 +60,7 @@ The LOCOMPARE mobile application has two main features:
 ### 3.1.1. Table View
 This feature mainly functions for the case like Helen in scenario 3. As soon as Helen starts Locompare, she will see the following screens and actions:  
 
-![Paper Prototype](https://www.dropbox.com/s/9m778e21nzrxu7f/paperprot_web.jpg?dl=0)
+![Paper prototype showing how the most common use case will occur.](https://dl.dropboxusercontent.com/u/17657334/paperprot_web.jpg)
   
 The main task will normally occur in the following order:  
 * Tapping the dropdown list and selecting location 1.
@@ -82,7 +82,8 @@ This feature works best for the case like Bob in scenario 1. Since Bob is more c
 * Tap to select a factor from the palette on the left.
 * (Optional) When Bob tilt his device to portrait, he will switch to the Table View (described above).
 
-The map is changing colours and interact with the selections of the pallette and Bob can zoom in and to change factors and see different results, which can help him to decide the closest place to his interests, to relocate. Full image can be accessed here.   
+The map is changing colours and interact with the selections of the pallette and Bob can zoom in and to change factors and see different results, which can help him to decide the closest place to his interests, to relocate. 
                                                          
-                 ![](672-Alvin_Anastasios/feature 2.jpg)
+![Paper prototype for the Map View.](https://dl.dropboxusercontent.com/u/17657334/paperprot2_web.jpg)  
+
 ## 3.2. Interface
