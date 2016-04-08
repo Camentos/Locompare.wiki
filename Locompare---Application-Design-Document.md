@@ -62,24 +62,24 @@ This feature mainly functions for the case like Helen in scenario 3. As soon as 
 
 View larger resolution to zoom in via this link.
 
-The main task will normally occur in the following order:
-Tapping the dropdown list and selecting location 1.
-Tapping the dropdown list and selecting location 2.
-(Optional) Tapping the dropdown list and selecting location 3.
-Tapping the ‘Compare’ button.
-Browsing through the comparison table.
+* The main task will normally occur in the following order:
+* Tapping the dropdown list and selecting location 1.
+* Tapping the dropdown list and selecting location 2.
+* (Optional) Tapping the dropdown list and selecting location 3.
+* Tapping the ‘Compare’ button.
+* Browsing through the comparison table.
 
-There will also be an optional and back function throughout to recover from mistakes:
-In the home screen, the default position is portrait. Users then can access the feature 2 (described below) by rotating the screen to landscape.
-In the location selection screen, if Helen accidentally chose the wrong location, she can tap and drag away the pin to remove it and select the right location.
-In the comparison table screen, the similarity rating (in %) is already determined by the data. However, Helen may reduce or increase the similarity rating herself by tapping and dragging the slider since everyone has subjective standards.
+* There will also be an optional and back function throughout to recover from mistakes:
+* In the home screen, the default position is portrait. Users then can access the feature 2 (described below) by rotating the screen to landscape.
+* In the location selection screen, if Helen accidentally chose the wrong location, she can tap and drag away the pin to remove it and select the right location.
+* In the comparison table screen, the similarity rating (in %) is already determined by the data. However, Helen may reduce or increase the similarity rating herself by tapping and dragging the slider since everyone has subjective standards.
 
 **Feature 2 - Map View**
-The Feature 2 is more useful for the case like Bob in scenario 1. Since Bob is more concerned about food in different countries, he can use the ‘Compare by Factors’ function in order to explore various locations. This is achieved by:
-Rotating his device landscape.
-Tap and select location from the dropdown list.
-Tap to select a factor from the palette on the left.
-(Optional) When Bob tilt his device to portrait, he will switch to the Table View (described above).
+* The Feature 2 is more useful for the case like Bob in scenario 1. Since Bob is more concerned about food in different countries, he can use the ‘Compare by Factors’ function in order to explore various locations. This is achieved by:
+* Rotating his device landscape.
+* Tap and select location from the dropdown list.
+* Tap to select a factor from the palette on the left.
+* (Optional) When Bob tilt his device to portrait, he will switch to the Table View (described above).
 
 The map is changing colours and interact with the selections of the pallette and Bob can zoom in and to change factors and see different results, which can help him to decide the closest place to his interests, to relocate. Full image can be accessed here.                                                                      
                  
