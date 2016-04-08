@@ -54,29 +54,29 @@ After some time, Helen’s son received a football scholarship but has to pursue
 ## 3.1. Screen Flow  
 
 The LOCOMPARE mobile application has two main features:
-To compare two or more locations based on pre-determined factors, which are then presented through tables side-by-side. This is called the Table View.
-To get information in general on how similar a certain location in comparison to other countries in the world. This will be presented via colored map. This is called the Map View.
+* To compare two or more locations based on pre-determined factors, which are then presented through tables side-by-side. This is called the **Table View**.
+* To get information in general on how similar a certain location in comparison to other countries in the world. This will be presented via colored map. This is called the **Map View**.
 
-**Feature 1 - Table View**
-This feature mainly functions for the case like Helen in scenario 3. As soon as Helen starts Locompare, she will see the following screens and actions:
+### 3.1.1. Table View
+This feature mainly functions for the case like Helen in scenario 3. As soon as Helen starts Locompare, she will see the following screens and actions:  
 
-View larger resolution to zoom in via this link.
-
-* The main task will normally occur in the following order:
+![](https://www.dropbox.com/s/9wsg4k43jwfpon3/paperprot.jpg?dl=0)
+  
+The main task will normally occur in the following order:  
 * Tapping the dropdown list and selecting location 1.
 * Tapping the dropdown list and selecting location 2.
 * (Optional) Tapping the dropdown list and selecting location 3.
 * Tapping the ‘Compare’ button.
 * Browsing through the comparison table.
-
-* There will also be an optional and back function throughout to recover from mistakes:
+  
+There will also be an optional and back function throughout to recover from mistakes:  
 * In the home screen, the default position is portrait. Users then can access the feature 2 (described below) by rotating the screen to landscape.
 * In the location selection screen, if Helen accidentally chose the wrong location, she can tap and drag away the pin to remove it and select the right location.
 * In the comparison table screen, the similarity rating (in %) is already determined by the data. However, Helen may reduce or increase the similarity rating herself by tapping and dragging the slider since everyone has subjective standards.
 
 
-**Feature 2 - Map View**
-The Feature 2 is more useful for the case like Bob in scenario 1. Since Bob is more concerned about food in different countries, he can use the ‘Compare by Factors’ function in order to explore various locations. This is achieved by:
+### 3.1.2. Map View  
+This feature works best for the case like Bob in scenario 1. Since Bob is more concerned about food in different countries, he can use the map view to explore various locations. This is achieved by:
 * Rotating his device landscape.
 * Tap and select location from the dropdown list.
 * Tap to select a factor from the palette on the left.
