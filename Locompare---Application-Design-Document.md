@@ -60,7 +60,7 @@ The LOCOMPARE mobile application has two main features:
 ### 3.1.1. Table View
 This feature mainly functions for the case like Helen in scenario 3. As soon as Helen starts Locompare, she will see the following screens and actions:  
 
-![](https://www.dropbox.com/s/9wsg4k43jwfpon3/paperprot.jpg?dl=0)
+![Paper Prototype](https://www.dropbox.com/s/9wsg4k43jwfpon3/paperprot.jpg?dl=0)
   
 The main task will normally occur in the following order:  
 * Tapping the dropdown list and selecting location 1.
