@@ -76,7 +76,7 @@ View larger resolution to zoom in via this link.
 
 
 **Feature 2 - Map View**
-* The Feature 2 is more useful for the case like Bob in scenario 1. Since Bob is more concerned about food in different countries, he can use the ‘Compare by Factors’ function in order to explore various locations. This is achieved by:
+The Feature 2 is more useful for the case like Bob in scenario 1. Since Bob is more concerned about food in different countries, he can use the ‘Compare by Factors’ function in order to explore various locations. This is achieved by:
 * Rotating his device landscape.
 * Tap and select location from the dropdown list.
 * Tap to select a factor from the palette on the left.
