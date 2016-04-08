@@ -83,9 +83,6 @@ The Feature 2 is more useful for the case like Bob in scenario 1. Since Bob is m
 * (Optional) When Bob tilt his device to portrait, he will switch to the Table View (described above).
 
 The map is changing colours and interact with the selections of the pallette and Bob can zoom in and to change factors and see different results, which can help him to decide the closest place to his interests, to relocate. Full image can be accessed here.   
-
-672-Alvin_Anastasios/feature 2.jpg                                                             
-                 
-
-
+                                                         
+                 ![](672-Alvin_Anastasios/feature 2.jpg)
 ## 3.2. Interface
