@@ -87,3 +87,12 @@ The map is changing colours and interact with the selections of the pallette and
 ![Paper prototype for the Map View.](https://dl.dropboxusercontent.com/u/17657334/paperprot2_web.jpg)  
 
 ## 3.2. Interface
+Application design is very simple and easy to used from the users.The linear process of using the application it increase the usability of it.
+
+## **1st step** - Selection method of comparison and analysis
+
+## **2nd step** - Selection of the locations
+
+## **3rd step** - Determination of factors
+
+## **4th step** - Visualization of the comparisons
