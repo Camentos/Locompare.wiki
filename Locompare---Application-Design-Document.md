@@ -89,7 +89,8 @@ The map is changing colours and interact with the selections of the pallette and
 ## 3.2. Interface
 Application design is very simple and easy to used from the users.The linear process of using the application it increase the usability of it.
 
-   **1st step** - Selection method of comparison and analysis
+   **1st step** - Selection method of comparison and analysis 
+          By the rotation of the device or screen the users they have the opportunity to choose to take the comparison between two location or to compare their location by choosing specific factors.
 
    **2nd step** - Selection of the locations
 
